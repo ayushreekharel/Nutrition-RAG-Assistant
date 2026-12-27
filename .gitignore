@@ -1,0 +1,20 @@
+# secrets
+.env
+
+# environments
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# generated / large files (rebuilt automatically on first run)
+chroma_db/
+data/*.pdf
+data/nutrition_text.txt
+
+.DS_Store
+
+# evaluation output (created automatically when you run an evaluation)
+results/
